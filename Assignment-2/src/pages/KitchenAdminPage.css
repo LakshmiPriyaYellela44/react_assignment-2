@@ -1,0 +1,28 @@
+.kitchen-page {
+  padding: 1.5rem;
+  animation: fadeIn 0.5s ease;
+}
+
+.kitchen-page h1 {
+  color: var(--primary);
+  margin-bottom: 1rem;
+}
+
+.kitchen-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.kitchen-page input {
+  width: 100px;
+  margin: 0.25rem;
+  padding: 0.3rem 0.4rem;
+  border-radius: var(--radius);
+  border: 1px solid #cbd5e1;
+  outline: none;
+}
+
+.kitchen-page input:focus {
+  border-color: var(--primary);
+}

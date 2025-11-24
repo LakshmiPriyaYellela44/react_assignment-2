@@ -1,0 +1,39 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: var(--primary);
+  color: white;
+  box-shadow: var(--shadow);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.navbar-left {
+  font-size: 1.3rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.navbar-right button {
+  margin-left: 0.5rem;
+  background: white;
+  color: var(--primary);
+  border: none;
+  padding: 0.5rem 0.9rem;
+  border-radius: var(--radius);
+  font-weight: 500;
+}
+
+.navbar-right button:hover {
+  background: var(--primary-light);
+  color: white;
+}
+
+.navbar-user {
+  margin-left: 0.8rem;
+  font-size: 0.9rem;
+  opacity: 0.9;
+}

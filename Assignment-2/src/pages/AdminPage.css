@@ -1,0 +1,49 @@
+.admin-page {
+  padding: 1.5rem;
+}
+
+.admin-page h1 {
+  color: var(--primary);
+  margin-bottom: 1rem;
+}
+
+.admin-layout {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 1.5rem;
+}
+
+.user-list-container,
+.posts-list {
+  background: var(--surface);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1rem;
+}
+
+.user-list-container input {
+  width: 100%;
+  padding: 0.5rem;
+  border-radius: var(--radius);
+  border: 1px solid #cbd5e1;
+  margin-bottom: 1rem;
+}
+
+.user-list-container li {
+  padding: 0.5rem;
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+
+.user-list-container li:hover {
+  background: #f1f5f9;
+}
+
+.user-list-container li.selected {
+  background: #dbeafe;
+}
+
+.post-card {
+  border-bottom: 1px solid #e2e8f0;
+  padding: 0.7rem 0;
+}
