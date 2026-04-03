@@ -1,0 +1,1 @@
+import os\nfrom dotenv import load_dotenv\n\nload_dotenv()\n\nclass Config:\n    LOG_LEVEL = os.getenv('LOG_LEVEL', 'DEBUG')
