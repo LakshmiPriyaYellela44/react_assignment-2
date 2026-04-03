@@ -1,1 +1,1 @@
-import os\nfrom dotenv import load_dotenv\n\nload_dotenv()\n\nclass Config:\n    LOG_LEVEL = os.getenv('LOG_LEVEL', 'DEBUG')
+import os\nfrom dotenv import load_dotenv\n\nload_dotenv()\n\ndef get_config():\n    return {\n        'DEBUG': os.getenv('DEBUG', 'False') == 'True',\n        'ENVIRONMENT': os.getenv('ENVIRONMENT', 'development')\n    }

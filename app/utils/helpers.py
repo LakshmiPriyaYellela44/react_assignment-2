@@ -1,1 +1,1 @@
-def add_numbers(a, b):\n    return a + b
+def helper_function():\n    return 'This is a helper function'
